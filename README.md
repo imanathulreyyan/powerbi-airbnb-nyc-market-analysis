@@ -7,7 +7,7 @@
 
 A **Power BI** project that explores 48,884 Airbnb listings in New York City (2019) and answers one question: **what drives the price of a listing, and what drives demand for it?** The dashboard compares the five boroughs, the three room types and 221 neighbourhoods.
 
-![Dashboard](powerbi/Airbnb_NYC_Market_Analysis_Dashboard.png)
+![Dashboard](Airbnb_NYC_Market_Analysis_Dashboard.png)
 
 ---
 
@@ -83,7 +83,7 @@ Cleaning was done in **Power Query**.
 
 ## 📉 The Dashboard
 
-Files: [`powerbi/Airbnb_NYC_Market_Analysis.pbix`](powerbi/Airbnb_NYC_Market_Analysis.pbix), [`powerbi/Airbnb_NYC_Market_Analysis_Dashboard.pdf`](powerbi/Airbnb_NYC_Market_Analysis_Dashboard.pdf) and [`powerbi/Airbnb_NYC_Market_Analysis_Dashboard.png`](powerbi/Airbnb_NYC_Market_Analysis_Dashboard.png)
+Files: [`Airbnb_NYC_Market_Analysis.pbix`](Airbnb_NYC_Market_Analysis.pbix), [`Airbnb_NYC_Market_Analysis_Dashboard.pdf`](Airbnb_NYC_Market_Analysis_Dashboard.pdf) and [`Airbnb_NYC_Market_Analysis_Dashboard.png`](Airbnb_NYC_Market_Analysis_Dashboard.png)
 
 | Section | What it shows |
 |---|---|
@@ -138,10 +138,9 @@ Listings Bar = IF(ISINSCOPE(AB_NYC_2019[neighbourhood_group]), [Listings])
 ```
 powerbi-airbnb-nyc-market-analysis/
 ├── README.md
-└── powerbi/
-    ├── Airbnb_NYC_Market_Analysis.pbix
-    ├── Airbnb_NYC_Market_Analysis_Dashboard.pdf
-    └── Airbnb_NYC_Market_Analysis_Dashboard.png
+├── Airbnb_NYC_Market_Analysis.pbix
+├── Airbnb_NYC_Market_Analysis_Dashboard.pdf
+└── Airbnb_NYC_Market_Analysis_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
